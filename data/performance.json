@@ -1,0 +1,16 @@
+[
+    {
+        "student_id": "101",
+        "student_name": "Rahul Sharma",
+        "marks": [
+            85.0,
+            87.0,
+            90.0,
+            96.0,
+            98.0
+        ],
+        "total": 456.0,
+        "percentage": 91.2,
+        "grade": "A+"
+    }
+]

@@ -1,0 +1,10 @@
+[
+    {
+        "student_id": "101",
+        "name": "Rahul Sharma",
+        "age": "21",
+        "course": "AI and Data Science",
+        "email": "rahul@gmail.com",
+        "phone": "9876543210"
+    }
+]
